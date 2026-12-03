@@ -188,7 +188,7 @@ class AgenteHibrido(Chatbot):
             if regla != "fuera_de_alcance":
                 return self._actuar(regla, ent, corregido, "reactiva", None, traza + [
                     f"Capa reactiva: el clasificador no reconoció ninguna palabra; las reglas reconocen {regla}."],
-                    componentes)
+                    componentes, sin_evidencia=True)
             incompleta = self._regla_incompleta(corregido, ent)
             if incompleta:
                 return self._actuar_o_pedir(incompleta, None, ent, corregido, traza + [
@@ -305,12 +305,15 @@ class AgenteHibrido(Chatbot):
         return self._salida("fallback", "fuera_de_alcance", respuesta, "deliberativa", confianza, traza, componentes,
                             sugerencias=sugerencias)
 
-    def _actuar(self, intencion, ent, texto, capa, confianza, traza, componentes, escalar=False):
+    def _actuar(self, intencion, ent, texto, capa, confianza, traza, componentes, escalar=False, sin_evidencia=False):
         """Ejecuta la intención con las herramientas (catálogo, cotización) y las respuestas de la fase 1."""
         if intencion == "fuera_de_alcance":
             return self._fallback(confianza, traza, componentes, mejorado=self.politica == "hibrida")
-        if (self.politica == "hibrida" and self.u.exigir_objeto and intencion == "buscar_pieza"
-                and not (ent["familia"] or ent["generico"] or ent["refs"] or ent["vehiculo"] or self.familia_en_curso)):
+        objeto = ent["familia"] or ent["generico"] or ent["refs"] or ent["vehiculo"]
+        # si el clasificador no reconoció ni una palabra, la palabra desconocida suele ser la pieza («¿tienen balatas?»):
+        # no se supone que hable de la pieza en curso
+        if (self.politica == "hibrida" and self.u.exigir_objeto and intencion == "buscar_pieza" and not objeto
+                and (sin_evidencia or not self.familia_en_curso)):
             return self._fallback(confianza, traza + ["Meta: buscar una pieza exige reconocer la pieza o el vehículo; "
                                                       "no se reconoce ninguno → no se adivina."], componentes,
                                   pieza_desconocida=True)

@@ -38,6 +38,14 @@ def test_pieza_que_no_se_reconoce_no_se_adivina(agente, texto):
     assert res["accion"] == "fallback" and res["respuesta"].startswith("No reconozco esa pieza")
 
 
+def test_pieza_desconocida_no_se_confunde_con_la_pieza_en_curso(agente):
+    agente.atender(texto="bomba de gasolina para tsuru 2005")
+    res = agente.atender(texto="¿tienen balatas?")
+    assert res["accion"] == "fallback" and res["respuesta"].startswith("No reconozco esa pieza")
+    res = agente.atender(texto="¿y para un aveo 2014?")          # con vehículo sí sigue con la pieza en curso
+    assert res["accion"] == "responder" and "gasolina" in res["respuesta"].lower()
+
+
 def test_confirma_cuando_duda_y_actua_si_el_cliente_dice_que_si(agente):
     res = agente.atender(texto="¿puedo hacer un depósito en su cuenta?")
     assert res["accion"] == "confirmar" and res["intencion"] == "formas_pago" and "Sí" in res["sugerencias"]
