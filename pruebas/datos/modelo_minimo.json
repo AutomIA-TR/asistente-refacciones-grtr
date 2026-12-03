@@ -1,0 +1,57 @@
+{
+ "tamano": 224,
+ "clases": [
+  {
+   "clase": "OXYGEN SENSOR",
+   "nombre": "sensor de oxígeno",
+   "familia": "SO"
+  },
+  {
+   "clase": "IGNITION COIL",
+   "nombre": "bobina de encendido",
+   "familia": "BE"
+  },
+  {
+   "clase": "FUEL INJECTOR",
+   "nombre": "inyector",
+   "familia": "IN"
+  },
+  {
+   "clase": "STARTER",
+   "nombre": "marcha (motor de arranque)",
+   "familia": "MA"
+  },
+  {
+   "clase": "OVERFLOW TANK",
+   "nombre": "depósito de agua",
+   "familia": "DA"
+  },
+  {
+   "clase": "SPARK PLUG",
+   "nombre": "bujía",
+   "familia": null
+  },
+  {
+   "clase": "OIL PRESSURE SENSOR",
+   "nombre": "sensor de presión de aceite",
+   "familia": null
+  },
+  {
+   "clase": "ALTERNATOR",
+   "nombre": "alternador",
+   "familia": null
+  },
+  {
+   "clase": "WATER PUMP",
+   "nombre": "bomba de agua",
+   "familia": null
+  },
+  {
+   "clase": "OIL FILTER",
+   "nombre": "filtro de aceite",
+   "familia": null
+  }
+ ],
+ "nota": "modelo mínimo para pruebas: misma entrada y salida que el real",
+ "onnx_base64": "CAk6ogMKMwoHZW50cmFkYQoEZWplcxIFbWVkaWEiClJlZHVjZU1lYW4qDwoIa2VlcGRpbXMYAKABAgoWCgVtZWRpYQoBVxICejAiBk1hdE11bAoPCgJ6MAoBYhIBeiIDQWRkCiEKAXoSBnNhbGlkYSIHU29mdG1heCoLCgRheGlzGAGgAQISDW1vZGVsb19taW5pbW8qgwEIAwgKEAFCAVdKeEyLLb06T+U8FdLJuwsQtzzVyEM9Wkl8O2/66jixSS+93rG9vIMhRbdB05I8sdL4POgQQ7zfyjG9F42tvP/EJz1zy+q8VeGcuzqfMD3tmUK9Rr0kPIBfOD2W79y8S+SeOziUJz35QBa9y28ZO8EizTyldIo8uVVTuyoxCAoQAUIBYkooAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACocCAIQB0IEZWplc0oQAQAAAAAAAAACAAAAAAAAAFohCgdlbnRyYWRhEhYKFAgBEhAKAAoDCOABCgMI4AEKAggDYhYKBnNhbGlkYRIMCgoIARIGCgAKAggKQgQKABAS"
+}
