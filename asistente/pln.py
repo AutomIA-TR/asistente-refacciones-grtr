@@ -175,6 +175,11 @@ class ModeloIntenciones:
         nombres = self.vocabulario.get_feature_names_out()
         return [str(nombres[j]) for j in fila.indices]
 
+    def terminos_desconocidos(self, texto):
+        """Las palabras del mensaje preprocesado que el clasificador nunca vio, sin contar las etiquetas de entidades."""
+        vocab = self.vocabulario.vocabulary_
+        return [t for t in self.pre.procesar(texto).split() if t not in ETIQUETAS and t not in vocab]
+
     def probabilidades(self, texto):
         """Probabilidad de cada intención, de mayor a menor: [(intención, p), ...]."""
         probs = self.modelo.predict_proba([self.pre.procesar(texto)])[0]

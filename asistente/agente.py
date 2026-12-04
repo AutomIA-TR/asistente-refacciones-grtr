@@ -317,6 +317,16 @@ class AgenteHibrido(Chatbot):
             return self._fallback(confianza, traza + ["Meta: buscar una pieza exige reconocer la pieza o el vehículo; "
                                                       "no se reconoce ninguno → no se adivina."], componentes,
                                   pieza_desconocida=True)
+        # una pieza que no está en el catálogo («busco balatas para tsuru», «¿cuánto cuestan los amortiguadores?»): el
+        # mensaje pide una pieza, no nombra ninguna del catálogo, no hay una pieza de antes y trae una palabra desconocida
+        if (self.politica == "hibrida" and self.u.exigir_objeto and intencion in ("buscar_pieza", "precio", "compatibilidad")
+                and not (ent["familia"] or ent["generico"] or ent["refs"]) and not self.familia_en_curso
+                and not (intencion != "buscar_pieza" and self.ultima_ref)):
+            desconocidas = self.pln.terminos_desconocidos(texto)
+            if desconocidas:
+                return self._fallback(confianza, traza + [
+                    f"Meta: {intencion} pide una pieza; «{desconocidas[0]}» no es del catálogo ni del vocabulario y no hay "
+                    "una pieza de antes → se dice que no se reconoce."], componentes, pieza_desconocida=True)
         self.fallos_seguidos = 0
         ent = dict(ent)
         if ent["familia"]:

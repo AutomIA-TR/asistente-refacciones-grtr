@@ -1,0 +1,217 @@
+{
+ "tamano": 224,
+ "clases": [
+  {
+   "clase": "OXYGEN SENSOR",
+   "nombre": "sensor de oxígeno",
+   "familia": "SO"
+  },
+  {
+   "clase": "IGNITION COIL",
+   "nombre": "bobina de encendido",
+   "familia": "BE"
+  },
+  {
+   "clase": "FUEL INJECTOR",
+   "nombre": "inyector",
+   "familia": "IN"
+  },
+  {
+   "clase": "STARTER",
+   "nombre": "marcha (motor de arranque)",
+   "familia": "MA"
+  },
+  {
+   "clase": "OVERFLOW TANK",
+   "nombre": "depósito de agua",
+   "familia": "DA"
+  },
+  {
+   "clase": "SPARK PLUG",
+   "nombre": "bujía",
+   "familia": null
+  },
+  {
+   "clase": "OIL PRESSURE SENSOR",
+   "nombre": "sensor de presión de aceite",
+   "familia": null
+  },
+  {
+   "clase": "ALTERNATOR",
+   "nombre": "alternador",
+   "familia": null
+  },
+  {
+   "clase": "WATER PUMP",
+   "nombre": "bomba de agua",
+   "familia": null
+  },
+  {
+   "clase": "OIL FILTER",
+   "nombre": "filtro de aceite",
+   "familia": null
+  }
+ ],
+ "preprocesamiento": "keras.applications.resnet50.preprocess_input: RGB a BGR y resta de la media de ImageNet, sin escalar",
+ "url": "https://github.com/AutomIA-TR/asistente-refacciones-grtr/releases/download/modelo-v1/piezas_resnet50.onnx",
+ "md5_onnx": "4f403bceeeda148452eac099563fd472",
+ "md5_keras": "93ce23c11885f749440ab0fc74db8d61",
+ "colab": {
+  "creado_utc": "2026-12-04T03:50:13+00:00",
+  "python": "3.13.16",
+  "tensorflow": "2.21.0",
+  "keras": "3.13.2",
+  "gpu": [
+   "/physical_device:GPU:0"
+  ],
+  "etapa_final": "B (fine-tuning)",
+  "particiones": {
+   "entrenamiento": 1352,
+   "validación": 290,
+   "prueba": 290
+  },
+  "exactitud_a": 0.9275862068965517,
+  "exactitud_b": 0.9379310344827586,
+  "val_a": 0.9206896424293518,
+  "val_b": 0.9482758641242981
+ },
+ "prueba": {
+  "fotos": 290,
+  "exactitud": 0.9379310344827586,
+  "precision_macro": 0.9418789247151315,
+  "recall_macro": 0.94004740717199,
+  "f1_macro": 0.9389036140407795,
+  "matriz_confusion": [
+   [
+    24,
+    1,
+    2,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    24,
+    2,
+    1,
+    0,
+    0,
+    2,
+    1,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    29,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    30,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    0,
+    29,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    24,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    30,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    28,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    27,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    27
+   ]
+  ]
+ },
+ "verificacion": {
+  "diferencia_maxima": 5.811452865600586e-06,
+  "diferencia_media": 2.5678178872112767e-07,
+  "fotos_que_cambian": 0,
+  "exactitud_keras_colab": 0.9379310344827586,
+  "tolerancia": 0.001
+ },
+ "url_fotos_demo": "https://github.com/AutomIA-TR/asistente-refacciones-grtr/releases/download/modelo-v1/fotos_demo.zip",
+ "md5_fotos_demo": "dd72af793f27fba3af8eed1c464ace5f",
+ "fuente_fotos": "50 Types of Car Parts (Kaggle, gpiosenka/car-parts-40-classes), licencia Apache 2.0; partición de prueba de colab_exportar_modelo.ipynb"
+}
