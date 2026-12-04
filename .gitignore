@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+.streamlit/secrets.toml
+*.keras
+modelo_piezas_final.zip
+datos/fotos_demo/
+datos/fotos_demo.zip
+modelos/*.onnx
+modelos/*.descarga

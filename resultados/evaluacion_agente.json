@@ -1,0 +1,1196 @@
+{
+ "umbral_actuar": 0.3,
+ "margen": 0.2,
+ "exigir_objeto": true,
+ "cv_utilidad": {
+  "0.30|0.00|False": 0.6984,
+  "0.30|0.05|False": 0.6968,
+  "0.30|0.10|False": 0.6929,
+  "0.30|0.15|False": 0.6976,
+  "0.30|0.20|False": 0.7119,
+  "0.35|0.00|False": 0.6944,
+  "0.35|0.05|False": 0.6944,
+  "0.35|0.10|False": 0.6905,
+  "0.35|0.15|False": 0.6952,
+  "0.35|0.20|False": 0.7111,
+  "0.40|0.00|False": 0.6976,
+  "0.40|0.05|False": 0.6976,
+  "0.40|0.10|False": 0.6976,
+  "0.40|0.15|False": 0.6976,
+  "0.40|0.20|False": 0.7087,
+  "0.45|0.00|False": 0.6786,
+  "0.45|0.05|False": 0.6786,
+  "0.45|0.10|False": 0.6786,
+  "0.45|0.15|False": 0.6849,
+  "0.45|0.20|False": 0.6976,
+  "0.50|0.00|False": 0.6865,
+  "0.50|0.05|False": 0.6865,
+  "0.50|0.10|False": 0.6865,
+  "0.50|0.15|False": 0.6929,
+  "0.50|0.20|False": 0.6929,
+  "0.55|0.00|False": 0.6881,
+  "0.55|0.05|False": 0.6881,
+  "0.55|0.10|False": 0.6881,
+  "0.55|0.15|False": 0.6881,
+  "0.55|0.20|False": 0.6881,
+  "0.60|0.00|False": 0.6849,
+  "0.60|0.05|False": 0.6849,
+  "0.60|0.10|False": 0.6849,
+  "0.60|0.15|False": 0.6849,
+  "0.60|0.20|False": 0.6849,
+  "0.30|0.00|True": 0.7048,
+  "0.30|0.05|True": 0.7032,
+  "0.30|0.10|True": 0.6992,
+  "0.30|0.15|True": 0.704,
+  "0.30|0.20|True": 0.7183,
+  "0.35|0.00|True": 0.7008,
+  "0.35|0.05|True": 0.7008,
+  "0.35|0.10|True": 0.6968,
+  "0.35|0.15|True": 0.7016,
+  "0.35|0.20|True": 0.7175,
+  "0.40|0.00|True": 0.704,
+  "0.40|0.05|True": 0.704,
+  "0.40|0.10|True": 0.704,
+  "0.40|0.15|True": 0.704,
+  "0.40|0.20|True": 0.7151,
+  "0.45|0.00|True": 0.6849,
+  "0.45|0.05|True": 0.6849,
+  "0.45|0.10|True": 0.6849,
+  "0.45|0.15|True": 0.6913,
+  "0.45|0.20|True": 0.704,
+  "0.50|0.00|True": 0.6929,
+  "0.50|0.05|True": 0.6929,
+  "0.50|0.10|True": 0.6929,
+  "0.50|0.15|True": 0.6992,
+  "0.50|0.20|True": 0.6992,
+  "0.55|0.00|True": 0.6944,
+  "0.55|0.05|True": 0.6944,
+  "0.55|0.10|True": 0.6944,
+  "0.55|0.15|True": 0.6944,
+  "0.55|0.20|True": 0.6944,
+  "0.60|0.00|True": 0.6913,
+  "0.60|0.05|True": 0.6913,
+  "0.60|0.10|True": 0.6913,
+  "0.60|0.15|True": 0.6913,
+  "0.60|0.20|True": 0.6913
+ },
+ "cv_utilidad_politicas": {
+  "reglas": 0.6317,
+  "clasificador": 0.6889,
+  "hibrida": 0.7183
+ },
+ "exactitud_modelo_calibrado_prueba": 0.8571,
+ "politicas": {
+  "reglas": {
+   "prueba_105": {
+    "n": 105,
+    "correcta": 81,
+    "confirma_correcta": 0,
+    "pide_dato": 0,
+    "fallback": 10,
+    "confirma_otra": 0,
+    "incorrecta": 14,
+    "utilidad_media": 0.6381,
+    "exactitud": 0.7714,
+    "precision_al_actuar": 0.8526,
+    "tasa_fallback": 0.0952,
+    "tasa_confirmacion": 0.0,
+    "tasa_error": 0.1333
+   },
+   "limite_23": {
+    "n": 23,
+    "correcta": 16,
+    "confirma_correcta": 0,
+    "pide_dato": 0,
+    "fallback": 4,
+    "confirma_otra": 0,
+    "incorrecta": 3,
+    "utilidad_media": 0.5652,
+    "exactitud": 0.6957,
+    "precision_al_actuar": 0.8421,
+    "tasa_fallback": 0.1739,
+    "tasa_confirmacion": 0.0,
+    "tasa_error": 0.1304
+   },
+   "turnos_43": {
+    "correctos": 43,
+    "n": 43,
+    "fallas": []
+   },
+   "por_intencion_prueba": {
+    "ayuda": {
+     "n": 7,
+     "recall": 0.571,
+     "precision": 1.0
+    },
+    "buscar_pieza": {
+     "n": 8,
+     "recall": 1.0,
+     "precision": 0.4
+    },
+    "catalogo": {
+     "n": 7,
+     "recall": 0.429,
+     "precision": 1.0
+    },
+    "compatibilidad": {
+     "n": 8,
+     "recall": 0.875,
+     "precision": 1.0
+    },
+    "consultar_referencia": {
+     "n": 8,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "cotizar": {
+     "n": 7,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "despedida": {
+     "n": 8,
+     "recall": 0.75,
+     "precision": 1.0
+    },
+    "envios": {
+     "n": 8,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "formas_pago": {
+     "n": 7,
+     "recall": 0.857,
+     "precision": 0.857
+    },
+    "fuera_de_alcance": {
+     "n": 7,
+     "recall": 0.143,
+     "precision": 0.091
+    },
+    "garantia": {
+     "n": 8,
+     "recall": 0.625,
+     "precision": 1.0
+    },
+    "horario_contacto": {
+     "n": 7,
+     "recall": 0.714,
+     "precision": 1.0
+    },
+    "precio": {
+     "n": 7,
+     "recall": 1.0,
+     "precision": 0.875
+    },
+    "saludo": {
+     "n": 8,
+     "recall": 0.75,
+     "precision": 1.0
+    }
+   },
+   "detalle_prueba": [
+    [
+     "prefiero hablar con alguien de ventas",
+     [
+      "horario_contacto"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿qué productos manejan?",
+     [
+      "catalogo"
+     ],
+     "responder",
+     "buscar_pieza",
+     "reactiva",
+     "incorrecta"
+    ],
+    [
+     "¿a qué se dedican?",
+     [
+      "catalogo"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿le entra a mi focus 2015?",
+     [
+      "compatibilidad"
+     ],
+     "responder",
+     "buscar_pieza",
+     "reactiva",
+     "incorrecta"
+    ],
+    [
+     "ya no necesito nada más",
+     [
+      "despedida"
+     ],
+     "responder",
+     "buscar_pieza",
+     "reactiva",
+     "incorrecta"
+    ],
+    [
+     "¿tienen bujías?",
+     [
+      "fuera_de_alcance"
+     ],
+     "responder",
+     "buscar_pieza",
+     "reactiva",
+     "incorrecta"
+    ],
+    [
+     "¿aceptan vales o cheques?",
+     [
+      "formas_pago"
+     ],
+     "responder",
+     "precio",
+     "reactiva",
+     "incorrecta"
+    ],
+    [
+     "¿qué familias de refacciones tienen?",
+     [
+      "catalogo"
+     ],
+     "responder",
+     "buscar_pieza",
+     "reactiva",
+     "incorrecta"
+    ],
+    [
+     "la pieza me salió mala, ¿qué hago?",
+     [
+      "garantia"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿trabajan los sábados?",
+     [
+      "horario_contacto"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿qué ofrecen?",
+     [
+      "catalogo"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "qué hubo",
+     [
+      "saludo"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "hola, ¿hay alguien que me atienda?",
+     [
+      "saludo"
+     ],
+     "responder",
+     "buscar_pieza",
+     "reactiva",
+     "incorrecta"
+    ],
+    [
+     "¿tienen limpiaparabrisas?",
+     [
+      "fuera_de_alcance"
+     ],
+     "responder",
+     "buscar_pieza",
+     "reactiva",
+     "incorrecta"
+    ],
+    [
+     "compré una bobina y falló, ¿la cambian?",
+     [
+      "garantia"
+     ],
+     "responder",
+     "buscar_pieza",
+     "reactiva",
+     "incorrecta"
+    ],
+    [
+     "te agradezco mucho",
+     [
+      "despedida"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿manejan refacciones para motos?",
+     [
+      "fuera_de_alcance"
+     ],
+     "responder",
+     "buscar_pieza",
+     "reactiva",
+     "incorrecta"
+    ],
+    [
+     "¿con quién estoy hablando?",
+     [
+      "ayuda"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿tienen faros de led?",
+     [
+      "fuera_de_alcance"
+     ],
+     "responder",
+     "buscar_pieza",
+     "reactiva",
+     "incorrecta"
+    ],
+    [
+     "¿necesito la factura para la garantía?",
+     [
+      "garantia"
+     ],
+     "responder",
+     "formas_pago",
+     "reactiva",
+     "incorrecta"
+    ],
+    [
+     "¿manejan amortiguadores?",
+     [
+      "fuera_de_alcance"
+     ],
+     "responder",
+     "buscar_pieza",
+     "reactiva",
+     "incorrecta"
+    ],
+    [
+     "¿eres un bot?",
+     [
+      "ayuda"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿qué cosas puedo preguntarte?",
+     [
+      "ayuda"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿tienen balatas?",
+     [
+      "fuera_de_alcance"
+     ],
+     "responder",
+     "buscar_pieza",
+     "reactiva",
+     "incorrecta"
+    ]
+   ],
+   "detalle_limite": [
+    [
+     "a ver, ponme dos de esas",
+     [
+      "cotizar"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿y si me sale chafa?",
+     [
+      "garantia"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿me das la dirección para ir a recoger?",
+     [
+      "horario_contacto"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿puedo hacer un depósito en su cuenta?",
+     [
+      "formas_pago"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿manejan clutch?",
+     [
+      "fuera_de_alcance"
+     ],
+     "responder",
+     "buscar_pieza",
+     "reactiva",
+     "incorrecta"
+    ],
+    [
+     "busco balatas para tsuru 2005",
+     [
+      "fuera_de_alcance"
+     ],
+     "responder",
+     "buscar_pieza",
+     "reactiva",
+     "incorrecta"
+    ],
+    [
+     "¿cuánto cuestan los amortiguadores?",
+     [
+      "fuera_de_alcance"
+     ],
+     "responder",
+     "precio",
+     "reactiva",
+     "incorrecta"
+    ]
+   ],
+   "capas_prueba": {
+    "reactiva": 94,
+    "deliberativa": 11
+   }
+  },
+  "clasificador": {
+   "prueba_105": {
+    "n": 105,
+    "correcta": 87,
+    "confirma_correcta": 0,
+    "pide_dato": 0,
+    "fallback": 12,
+    "confirma_otra": 0,
+    "incorrecta": 6,
+    "utilidad_media": 0.7714,
+    "exactitud": 0.8286,
+    "precision_al_actuar": 0.9355,
+    "tasa_fallback": 0.1143,
+    "tasa_confirmacion": 0.0,
+    "tasa_error": 0.0571
+   },
+   "limite_23": {
+    "n": 23,
+    "correcta": 19,
+    "confirma_correcta": 0,
+    "pide_dato": 0,
+    "fallback": 2,
+    "confirma_otra": 0,
+    "incorrecta": 2,
+    "utilidad_media": 0.7391,
+    "exactitud": 0.8261,
+    "precision_al_actuar": 0.9048,
+    "tasa_fallback": 0.087,
+    "tasa_confirmacion": 0.0,
+    "tasa_error": 0.087
+   },
+   "turnos_43": {
+    "correctos": 41,
+    "n": 43,
+    "fallas": [
+     {
+      "conv": 5,
+      "usuario": "adiós",
+      "esperada": "despedida",
+      "accion": "fallback",
+      "intencion": "fuera_de_alcance",
+      "capa": "deliberativa",
+      "ok": false,
+      "escalar": false
+     },
+     {
+      "conv": 7,
+      "usuario": "¿cuánto es el total?",
+      "esperada": "cotizar",
+      "accion": "responder",
+      "intencion": "precio",
+      "capa": "deliberativa",
+      "ok": false,
+      "escalar": false
+     }
+    ]
+   },
+   "por_intencion_prueba": {
+    "ayuda": {
+     "n": 7,
+     "recall": 0.714,
+     "precision": 1.0
+    },
+    "buscar_pieza": {
+     "n": 8,
+     "recall": 0.875,
+     "precision": 1.0
+    },
+    "catalogo": {
+     "n": 7,
+     "recall": 0.571,
+     "precision": 0.571
+    },
+    "compatibilidad": {
+     "n": 8,
+     "recall": 1.0,
+     "precision": 0.889
+    },
+    "consultar_referencia": {
+     "n": 8,
+     "recall": 0.875,
+     "precision": 1.0
+    },
+    "cotizar": {
+     "n": 7,
+     "recall": 0.714,
+     "precision": 1.0
+    },
+    "despedida": {
+     "n": 8,
+     "recall": 0.75,
+     "precision": 0.857
+    },
+    "envios": {
+     "n": 8,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "formas_pago": {
+     "n": 7,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "fuera_de_alcance": {
+     "n": 7,
+     "recall": 0.857,
+     "precision": 0.333
+    },
+    "garantia": {
+     "n": 8,
+     "recall": 0.875,
+     "precision": 1.0
+    },
+    "horario_contacto": {
+     "n": 7,
+     "recall": 0.429,
+     "precision": 0.75
+    },
+    "precio": {
+     "n": 7,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "saludo": {
+     "n": 8,
+     "recall": 0.875,
+     "precision": 1.0
+    }
+   },
+   "detalle_prueba": [
+    [
+     "necesito hablar con una persona",
+     [
+      "horario_contacto"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "busco piezas para un cruze 2014",
+     [
+      "buscar_pieza"
+     ],
+     "responder",
+     "compatibilidad",
+     "deliberativa",
+     "incorrecta"
+    ],
+    [
+     "lista de productos",
+     [
+      "catalogo"
+     ],
+     "responder",
+     "despedida",
+     "deliberativa",
+     "incorrecta"
+    ],
+    [
+     "haz el presupuesto",
+     [
+      "cotizar"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿a qué se dedican?",
+     [
+      "catalogo"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "ya no necesito nada más",
+     [
+      "despedida"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "la pieza me salió mala, ¿qué hago?",
+     [
+      "garantia"
+     ],
+     "responder",
+     "catalogo",
+     "deliberativa",
+     "incorrecta"
+    ],
+    [
+     "¿tienen en catálogo la BD-3317?",
+     [
+      "consultar_referencia"
+     ],
+     "responder",
+     "catalogo",
+     "deliberativa",
+     "incorrecta"
+    ],
+    [
+     "¿abren temprano?",
+     [
+      "horario_contacto"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿trabajan los sábados?",
+     [
+      "horario_contacto"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿qué ofrecen?",
+     [
+      "catalogo"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "qué hubo",
+     [
+      "saludo"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "te agradezco mucho",
+     [
+      "despedida"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿cuál es el total de mi pedido?",
+     [
+      "cotizar"
+     ],
+     "responder",
+     "horario_contacto",
+     "deliberativa",
+     "incorrecta"
+    ],
+    [
+     "¿manejan refacciones para motos?",
+     [
+      "fuera_de_alcance"
+     ],
+     "responder",
+     "catalogo",
+     "deliberativa",
+     "incorrecta"
+    ],
+    [
+     "¿con quién estoy hablando?",
+     [
+      "ayuda"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿abren los domingos?",
+     [
+      "horario_contacto"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿eres un bot?",
+     [
+      "ayuda"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ]
+   ],
+   "detalle_limite": [
+    [
+     "a ver, ponme dos de esas",
+     [
+      "cotizar"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿y si me sale chafa?",
+     [
+      "garantia"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "busco balatas para tsuru 2005",
+     [
+      "fuera_de_alcance"
+     ],
+     "responder",
+     "compatibilidad",
+     "deliberativa",
+     "incorrecta"
+    ],
+    [
+     "¿cuánto cuestan los amortiguadores?",
+     [
+      "fuera_de_alcance"
+     ],
+     "responder",
+     "precio",
+     "deliberativa",
+     "incorrecta"
+    ]
+   ],
+   "capas_prueba": {
+    "deliberativa": 105
+   }
+  },
+  "hibrida": {
+   "prueba_105": {
+    "n": 105,
+    "correcta": 87,
+    "confirma_correcta": 0,
+    "pide_dato": 0,
+    "fallback": 12,
+    "confirma_otra": 0,
+    "incorrecta": 6,
+    "utilidad_media": 0.7714,
+    "exactitud": 0.8286,
+    "precision_al_actuar": 0.9355,
+    "tasa_fallback": 0.1143,
+    "tasa_confirmacion": 0.0,
+    "tasa_error": 0.0571
+   },
+   "limite_23": {
+    "n": 23,
+    "correcta": 20,
+    "confirma_correcta": 1,
+    "pide_dato": 0,
+    "fallback": 2,
+    "confirma_otra": 0,
+    "incorrecta": 0,
+    "utilidad_media": 0.8913,
+    "exactitud": 0.8696,
+    "precision_al_actuar": 1.0,
+    "tasa_fallback": 0.087,
+    "tasa_confirmacion": 0.0435,
+    "tasa_error": 0.0
+   },
+   "turnos_43": {
+    "correctos": 43,
+    "n": 43,
+    "fallas": []
+   },
+   "por_intencion_prueba": {
+    "ayuda": {
+     "n": 7,
+     "recall": 0.714,
+     "precision": 1.0
+    },
+    "buscar_pieza": {
+     "n": 8,
+     "recall": 0.875,
+     "precision": 1.0
+    },
+    "catalogo": {
+     "n": 7,
+     "recall": 0.571,
+     "precision": 0.667
+    },
+    "compatibilidad": {
+     "n": 8,
+     "recall": 0.875,
+     "precision": 0.875
+    },
+    "consultar_referencia": {
+     "n": 8,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "cotizar": {
+     "n": 7,
+     "recall": 0.714,
+     "precision": 1.0
+    },
+    "despedida": {
+     "n": 8,
+     "recall": 0.75,
+     "precision": 0.857
+    },
+    "envios": {
+     "n": 8,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "formas_pago": {
+     "n": 7,
+     "recall": 1.0,
+     "precision": 0.875
+    },
+    "fuera_de_alcance": {
+     "n": 7,
+     "recall": 0.857,
+     "precision": 0.333
+    },
+    "garantia": {
+     "n": 8,
+     "recall": 0.75,
+     "precision": 1.0
+    },
+    "horario_contacto": {
+     "n": 7,
+     "recall": 0.571,
+     "precision": 0.8
+    },
+    "precio": {
+     "n": 7,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "saludo": {
+     "n": 8,
+     "recall": 0.875,
+     "precision": 1.0
+    }
+   },
+   "detalle_prueba": [
+    [
+     "busco piezas para un cruze 2014",
+     [
+      "buscar_pieza"
+     ],
+     "responder",
+     "compatibilidad",
+     "deliberativa",
+     "incorrecta"
+    ],
+    [
+     "lista de productos",
+     [
+      "catalogo"
+     ],
+     "responder",
+     "despedida",
+     "deliberativa",
+     "incorrecta"
+    ],
+    [
+     "haz el presupuesto",
+     [
+      "cotizar"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿a qué se dedican?",
+     [
+      "catalogo"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿le entra a mi focus 2015?",
+     [
+      "compatibilidad"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "ya no necesito nada más",
+     [
+      "despedida"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "la pieza me salió mala, ¿qué hago?",
+     [
+      "garantia"
+     ],
+     "responder",
+     "catalogo",
+     "deliberativa",
+     "incorrecta"
+    ],
+    [
+     "¿abren temprano?",
+     [
+      "horario_contacto"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿trabajan los sábados?",
+     [
+      "horario_contacto"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿qué ofrecen?",
+     [
+      "catalogo"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "qué hubo",
+     [
+      "saludo"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "te agradezco mucho",
+     [
+      "despedida"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿cuál es el total de mi pedido?",
+     [
+      "cotizar"
+     ],
+     "responder",
+     "horario_contacto",
+     "deliberativa",
+     "incorrecta"
+    ],
+    [
+     "¿manejan refacciones para motos?",
+     [
+      "fuera_de_alcance"
+     ],
+     "responder",
+     "catalogo",
+     "deliberativa",
+     "incorrecta"
+    ],
+    [
+     "¿con quién estoy hablando?",
+     [
+      "ayuda"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿necesito la factura para la garantía?",
+     [
+      "garantia"
+     ],
+     "responder",
+     "formas_pago",
+     "deliberativa",
+     "incorrecta"
+    ],
+    [
+     "¿abren los domingos?",
+     [
+      "horario_contacto"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿eres un bot?",
+     [
+      "ayuda"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ]
+   ],
+   "detalle_limite": [
+    [
+     "a ver, ponme dos de esas",
+     [
+      "cotizar"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿y si me sale chafa?",
+     [
+      "garantia"
+     ],
+     "fallback",
+     "fuera_de_alcance",
+     "deliberativa",
+     "fallback"
+    ],
+    [
+     "¿puedo hacer un depósito en su cuenta?",
+     [
+      "formas_pago"
+     ],
+     "confirmar",
+     "formas_pago",
+     "deliberativa",
+     "confirma_correcta"
+    ]
+   ],
+   "capas_prueba": {
+    "deliberativa": 103,
+    "reactiva": 2
+   }
+  }
+ }
+}

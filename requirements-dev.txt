@@ -1,0 +1,8 @@
+# Pruebas, evaluación y conversión del modelo (además de requirements.txt)
+-r requirements.txt
+pytest==9.2.0
+pytest-cov
+pyflakes
+radon
+# sólo para scripts/convertir_modelo.py (las versiones de Colab):
+# tensorflow==2.21.0  keras==3.13.2
