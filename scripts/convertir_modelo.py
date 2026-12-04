@@ -3,9 +3,9 @@
 Entrada: modelo_piezas_final.zip, el que descarga la sección 13 de colab_exportar_modelo.ipynb.
 Salida:  modelos/piezas_resnet50.onnx y modelos/piezas_resnet50.json (clases, métricas y la verificación).
 
-La verificación pasa las 290 fotos de prueba por el camino de la app (asistente/vision.py: PIL, redimensionado bilineal
-en NumPy y ONNX Runtime) y compara contra las probabilidades que dio Keras en Colab sobre las mismas fotos. Se niega a
-escribir si alguna foto cambia de clase o si la exactitud no es la de Colab.
+La verificación pasa las 290 fotos de prueba por el camino de la app (asistente/vision.py: el JPEG leído como lo lee
+TensorFlow, redimensionado bilineal en NumPy y ONNX Runtime) y compara contra las probabilidades que dio Keras en Colab
+sobre las mismas fotos. Se niega a escribir si alguna foto cambia de clase o si la exactitud no es la de Colab.
 
 Requiere TensorFlow y Keras (las versiones de Colab) además de onnxruntime. Uso, desde la raíz del repositorio:
     python scripts/convertir_modelo.py <modelo_piezas_final.zip> [--fotos-demo datos/fotos_demo]
@@ -24,11 +24,10 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from asistente.vision import ClasificadorPiezas  # noqa: E402
 
-# Diferencia máxima de probabilidad aceptada entre Keras en Colab y la app. No viene de ONNX (difiere de Keras en ~1e-6)
-# sino de decodificar el JPEG con Pillow en lugar de TensorFlow: en la prueba en seco, con fotos de ruido (el peor caso
-# para un decodificador) los píxeles diferían hasta en 5 niveles y las probabilidades hasta en 9.3e-3. Además de esta
-# tolerancia, ninguna foto puede cambiar de clase y la exactitud tiene que ser idéntica.
-TOLERANCIA = 0.02
+# Diferencia máxima de probabilidad aceptada entre Keras en Colab y la app. Con el JPEG leído como TensorFlow, la
+# diferencia es de ~1e-5 (GPU contra procesador y Keras contra ONNX). Con Pillow era de 0.18 y una foto cambiaba de clase.
+# Además de esta tolerancia, ninguna foto puede cambiar de clase y la exactitud tiene que ser idéntica.
+TOLERANCIA = 1e-3
 
 
 def md5(ruta):
@@ -97,7 +96,7 @@ def main():
     exactitud_keras = float((prob_keras.argmax(1) == y).mean())
     print(f"Verificación en {len(y)} fotos de prueba · diferencia máxima de probabilidad: {dif:.2e} · "
           f"(media por foto {dif_media:.2e}) · fotos que cambian de clase: {cambian}")
-    print(f"Exactitud · Keras en Colab: {exactitud_keras:.4f} · app (PIL + NumPy + ONNX Runtime): {exactitud_app:.4f}")
+    print(f"Exactitud · Keras en Colab: {exactitud_keras:.4f} · app (simplejpeg, NumPy y ONNX Runtime): {exactitud_app:.4f}")
 
     from sklearn.metrics import confusion_matrix, precision_recall_fscore_support
     p, r, f1, _ = precision_recall_fscore_support(y, prob_app.argmax(1), average="macro", zero_division=0)
