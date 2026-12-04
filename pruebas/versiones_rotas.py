@@ -52,6 +52,10 @@ ROTAS = [
      "la interfaz no maneja una API caída"),
     ("asistente/agente.py", "and (sin_evidencia or not self.familia_en_curso)):", "and not self.familia_en_curso):",
      "supone que una pieza desconocida es la pieza en curso («¿tienen balatas?» a media conversación)"),
+    ("asistente/agente.py", "            if desconocidas:\n", "            if False:\n",
+     "responde precio o compatibilidad de una pieza que no está en el catálogo («busco balatas para tsuru 2005»)"),
+    ("asistente/vision.py", 'colorspace="RGB", fastdct=True, fastupsample=False)',
+     'colorspace="RGB", fastdct=False, fastupsample=False)', "decodifica el JPEG distinto de TensorFlow"),
 ]
 COPIAR = ["asistente", "pruebas", "datos", "asistente_fase1.py", "streamlit_app.py", ".streamlit"]
 

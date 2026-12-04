@@ -1,5 +1,7 @@
 """El PLN reproduce la fase 2, y el preprocesamiento de fotos reproduce a TensorFlow sin TensorFlow."""
 
+import base64
+import hashlib
 import io
 import json
 import os
@@ -102,6 +104,14 @@ def test_png_con_transparencia_y_orientacion_exif(vision_minima):
     buf = io.BytesIO()
     img.save(buf, format="JPEG", exif=exif.tobytes())
     assert vision_minima.abrir(buf.getvalue()).shape == (60, 30, 3)
+
+
+def test_jpeg_se_decodifica_igual_que_tensorflow():
+    """Con Pillow los píxeles difieren hasta en 5 niveles; en las 290 fotos de prueba eso cambiaba la clase de una."""
+    ref = json.load(open(os.path.join(DATOS_PRUEBA, "jpeg_tf.json"), encoding="utf-8"))
+    rgb = ClasificadorPiezas.abrir(base64.b64decode(ref["jpeg_base64"]))
+    assert list(rgb.shape) == ref["forma"] and ref["md5_tf"] != ref["md5_pillow"]
+    assert hashlib.md5(np.ascontiguousarray(rgb).tobytes()).hexdigest() == ref["md5_tf"]
 
 
 @pytest.mark.parametrize("datos, codigo", [(b"", 400), (b"texto que no es foto", 415),

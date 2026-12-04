@@ -38,6 +38,18 @@ def test_pieza_que_no_se_reconoce_no_se_adivina(agente, texto):
     assert res["accion"] == "fallback" and res["respuesta"].startswith("No reconozco esa pieza")
 
 
+@pytest.mark.parametrize("texto", ["busco balatas para tsuru 2005", "¿cuánto cuestan los amortiguadores?"])
+def test_pieza_que_no_esta_en_el_catalogo_aunque_traiga_vehiculo_o_precio(agente, texto):
+    """Fase 2 respondía compatibilidad y precio; la retroalimentación del Avance 2 pidió mejorar el fuera de alcance."""
+    res = agente.atender(texto=texto)
+    assert res["accion"] == "fallback" and res["respuesta"].startswith("No reconozco esa pieza")
+
+
+def test_sin_palabras_desconocidas_pide_la_pieza(agente):
+    res = agente.atender(texto="¿le queda a mi tsuru 2005?")
+    assert res["accion"] == "responder" and res["intencion"] == "compatibilidad" and "¿Qué pieza" in res["respuesta"]
+
+
 def test_pieza_desconocida_no_se_confunde_con_la_pieza_en_curso(agente):
     agente.atender(texto="bomba de gasolina para tsuru 2005")
     res = agente.atender(texto="¿tienen balatas?")
